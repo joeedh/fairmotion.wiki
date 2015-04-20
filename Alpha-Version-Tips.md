@@ -2,3 +2,11 @@ This page is for workarounds, non-obvious features, and hotkeys related to the a
 
 * You can split the screen by pressing "v".  Note that you can't have two canvas editors open at the same time, so make sure to click the menu box on the lower-left of the screen and switch to another editor (e.g. Material, DopeSheet).
 
+* If you press W, you'll get a handy little menu.  It has these items:
+  1. Copy Pose.  For animation; "remembers" the position of *selected* vertices.
+  2. Paste Pose.  Pastes stored post from #1.
+  3. Toggle Step Mode.  Toggles whether a vertex's keyframes are interpolated using arcs, or just a simple step function.
+  4. Connect Handles.  Tie the handles of two curves that share a single vertex together.  This happens automatically.  Note that handles (currently) only show up when vertices belong to more than two curves.
+  5. Disconnect Handles.  *Important*: If you are "missing" a handle, #4 has probably mangled it.  This will reset it.
+  6. Key Selected.  Inserts a keyframe (note that keyframes are inserted automatically, you typically don't use this).
+  7. Key Edges.  Inserts a keyframe for a curve segment's Z-layer (my bad, called it edges).  This *is not inserted automatically.*  
