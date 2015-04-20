@@ -10,3 +10,5 @@ This page is for workarounds, non-obvious features, and hotkeys related to the a
   5. Disconnect Handles.  *Important*: If you are "missing" a handle, #4 has probably mangled it.  This will reset it.
   6. Key Selected.  Inserts a keyframe (note that keyframes are inserted automatically, you typically don't use this).
   7. Key Edges.  Inserts a keyframe for a curve segment's Z-layer (my bad, called it edges).  This *is not inserted automatically.*  
+
+* If you press C, you can select all vertices within a circle.  Expand/contract the circle with +/-.  Right-clicking instead of left-clicking will deselect.
