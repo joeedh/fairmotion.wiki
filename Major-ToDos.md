@@ -1,3 +1,4 @@
+-  Find user's home directory to save .settings.bin if in direct file system mode.
 -  Change for..in loops to for..of
     - Partially (mostly?) completed.
 - Finish new Babel-based transpiler
