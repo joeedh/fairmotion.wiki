@@ -3,7 +3,7 @@
     - Partially (mostly?) completed.
 - Finish new Babel-based transpiler
 - Test Linux support
-    - I've not tested the code on Linux since I forked it from [All-Shape](www.all-shape.com).  I have no idea if it works; I did build it on Linux a few times, but that was a while ago.
+    - I've not tested the code on Linux since I forked it from [All-Shape](http://www.all-shape.com).  I have no idea if it works; I did build it on Linux a few times, but that was a while ago.
 - Rewrite server from scratch (node? python? C?)
 - ~~Finish de-globalizing code~~
 - Refactor event code.
