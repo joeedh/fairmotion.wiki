@@ -1,4 +1,5 @@
-## Change for..in loops to for..of
+##  Change for..in loops to for..of
+    Partially (mostly?) completed.
 ## Finish new Babel-based transpiler
 ## Rewrite server from scratch (node? python? C?)
 ## ~~Finish de-globalizing code~~
