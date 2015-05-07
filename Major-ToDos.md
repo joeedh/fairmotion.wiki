@@ -1,3 +1,4 @@
+-  Refactor UI code to more easily allow multiple canvas layers (it's partway there already).
 -  Find user's home directory to save .settings.bin if in direct file system mode.
 -  Change for..in loops to for..of
     - Partially (mostly?) completed.
